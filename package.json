@@ -1,0 +1,36 @@
+{
+  "name": "applicant-toolkit",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start"
+  },
+  "keywords": ["job-search", "resume", "cover-letter", "ai", "mastra", "recruitment", "career"],
+  "author": "Your Name",
+  "license": "ISC",
+  "description": "AI-powered job application toolkit with resume tailoring, cover letter generation, and contact finding capabilities",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^1.0.0",
+    "@mastra/core": "^0.13.2",
+    "@mastra/libsql": "^0.13.2",
+    "@mastra/loggers": "^0.10.6",
+    "@mastra/memory": "^0.12.2",
+    "jspdf": "^3.0.1",
+    "mammoth": "^1.10.0",
+    "pdf-parse": "^1.1.1",
+    "puppeteer": "^24.16.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "mastra": "^0.10.21",
+    "typescript": "^5.9.2"
+  }
+}
